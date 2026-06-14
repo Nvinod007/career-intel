@@ -1,0 +1,32 @@
+{
+  "profiles": [
+    {
+      "id": "hyderabad-software-engineer",
+      "actorId": "curious_coder/linkedin-jobs-scraper",
+      "urls": [
+        "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer&location=Hyderabad%2C%20Telangana%2C%20India&f_TPR=r604800&position=1&pageNum=0"
+      ],
+      "count": 50,
+      "scrapeCompany": false,
+      "splitByLocation": false
+    },
+    {
+      "id": "india-remote-frontend-react",
+      "actorId": "curious_coder/linkedin-jobs-scraper",
+      "urls": [
+        "https://www.linkedin.com/jobs/search/?keywords=Frontend%20Engineer%20React&location=India&f_WT=2&f_TPR=r604800&position=1&pageNum=0"
+      ],
+      "count": 50,
+      "scrapeCompany": false
+    },
+    {
+      "id": "india-remote-react-native",
+      "actorId": "curious_coder/linkedin-jobs-scraper",
+      "urls": [
+        "https://www.linkedin.com/jobs/search/?keywords=React%20Native&location=India&f_WT=2&f_TPR=r604800&position=1&pageNum=0"
+      ],
+      "count": 50,
+      "scrapeCompany": false
+    }
+  ]
+}

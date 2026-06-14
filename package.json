@@ -1,0 +1,22 @@
+{
+  "name": "career-intel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "scrape": "tsx src/cli.ts scrape",
+    "report": "tsx src/cli.ts report",
+    "match": "tsx src/cli.ts match",
+    "dashboard:sync": "tsx src/cli.ts dashboard-sync",
+    "test": "tsx --test tests/**/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}

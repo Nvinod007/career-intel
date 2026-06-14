@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+data/jobs.json
+data/jobs.jsonl
+data/raw/
+reports/
+dashboard/jobs.json
+*.log
+.DS_Store
+
+# Local resume for matching — do not commit (PII)
+resume.txt
+resume.pdf
+RESUME.txt
+RESUME.pdf
